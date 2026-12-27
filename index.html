@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Next Investment Journey — Academic Prototype</title>
+<style>
+:root{--green:#00a86b;--dark:#14251e;--muted:#65736c;--bg:#f3f7f5;--line:#e2ebe6;--white:#fff;--mint:#e9f8f1;--blue:#edf4ff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(140deg,#eff8f3,#f4f7fb);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial;color:var(--dark)}
+.wrap{max-width:1100px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.brand{font-weight:800;letter-spacing:-.4px;font-size:19px}.brand span{color:var(--green)}.tag{font-size:11px;color:#73551b;background:#fff4d8;padding:8px 11px;border-radius:20px;font-weight:700}
+.layout{display:grid;grid-template-columns: minmax(280px,390px) 1fr;gap:24px;align-items:start}.phone{background:#101b16;padding:12px;border-radius:34px;box-shadow:0 18px 55px #1c392526;max-width:390px;margin:auto;width:100%}.screen{background:#f8fbf9;border-radius:25px;min-height:690px;padding:20px 17px;overflow:hidden;position:relative}.status{font-size:11px;color:#809087;display:flex;justify-content:space-between;margin-bottom:20px}.apphead{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.logo{font-weight:850;font-size:20px}.avatar{background:#e5f4ec;border-radius:50%;padding:9px;color:#08784f;font-weight:800}
+h1{font-size:25px;line-height:1.12;letter-spacing:-.7px;margin:7px 0 10px}h2{font-size:19px;letter-spacing:-.4px;margin:5px 0 8px}p{color:var(--muted);font-size:13px;line-height:1.5;margin:7px 0 13px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:1px;color:#008657;text-transform:uppercase}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:15px;margin:12px 0;box-shadow:0 3px 12px #193b2507}.hero{background:linear-gradient(135deg,#e2f8ed,#eff8ff);border:0}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.small{font-size:11px;color:var(--muted)}.pill{font-size:10px;background:#e8f7ef;color:#08784f;border-radius:20px;padding:6px 9px;font-weight:750}.btn{width:100%;border:0;border-radius:13px;background:var(--green);color:white;font-weight:800;padding:13px 15px;margin-top:9px;cursor:pointer;font-size:13px}.btn.secondary{background:white;color:#08784f;border:1px solid #b9e6d0}.btn.ghost{background:transparent;color:#08784f;border:1px solid #cce7d9}.btn:focus,.choice:focus{outline:3px solid #9bdcc0;outline-offset:2px}.choice{width:100%;border:1px solid var(--line);border-radius:13px;background:white;text-align:left;padding:13px;margin:6px 0;cursor:pointer;color:var(--dark);font-weight:700}.choice span{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:4px}.choice.selected{border:2px solid var(--green);background:#f0fbf5}.back{background:none;border:0;color:#08784f;font-weight:750;padding:4px 0;cursor:pointer}.progress{height:5px;background:#e5eee9;border-radius:9px;margin:12px 0 18px;overflow:hidden}.progress div{height:100%;background:var(--green);width:0;transition:.2s}.tile{display:flex;gap:11px;align-items:center}.ico{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:#e9f8f1;font-size:19px;flex-shrink:0}.bottom{font-size:10px;color:#829087;text-align:center;margin-top:17px}.side{padding:15px 4px}.side h2{font-size:22px}.sidebox{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;margin:13px 0}.sidebox li{margin:9px 0;color:#53635a;font-size:13px;line-height:1.4}.notice{background:#fff7e6;border:1px solid #f5e2b6;padding:12px;border-radius:13px;font-size:11px;color:#76561a;line-height:1.45}.hidden{display:none!important}.meter{height:7px;background:#e9efeb;border-radius:9px;overflow:hidden}.meter i{display:block;height:100%;background:var(--green);width:66%}
+@media(max-width:760px){.wrap{padding:13px}.layout{grid-template-columns:1fr}.side{padding:4px}.phone{max-width:390px}.top{align-items:flex-start}.tag{max-width:170px;text-align:center}.screen{min-height:670px}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="brand">NextStep<span>*</span> concept lab</div><div class="tag">Independent academic prototype · Not an official Groww product</div></header>
+<div class="layout">
+<div class="phone"><main class="screen">
+<div class="status"><span>9:41</span><span>●●●　◖</span></div>
+<div class="apphead"><div class="logo">NextStep<span style="color:#00a86b">*</span></div><div class="avatar">A</div></div>
+<div class="progress"><div id="prog"></div></div>
+<section id="s0">
+<div class="eyebrow">Home · Demo account</div><h1>Good morning, Alex</h1><p>Your money journey, at your pace.</p>
+<div class="card"><div class="row"><b>Portfolio snapshot</b><span class="pill">DEMO DATA</span></div><h2 style="font-size:26px;margin:13px 0 2px">₹5,000</h2><div class="small">Illustrative invested amount · not live data</div><div class="row" style="margin-top:14px"><span class="small">First investment</span><b style="font-size:12px">Completed</b></div></div>
+<div class="card hero"><div class="eyebrow">A new step, no pressure</div><h2>Not sure what comes after your first investment?</h2><p>Explore simple explanations, understand your concerns and learn at your own pace.</p><button class="btn" onclick="go(1)">Explore your next steps →</button></div>
+<div class="card"><div class="tile"><div class="ico">📘</div><div><b style="font-size:13px">Learn the basics</b><div class="small">Short, plain-language explainers</div></div></div></div>
+<div class="bottom">All amounts and portfolio details are fictional demo data.</div>
+</section>
+<section id="s1" class="hidden">
+<button class="back" onclick="go(0)">← Home</button><div class="eyebrow">Your guided journey · 1 of 4</div><h1>How are you feeling about your first investment?</h1><p>There is no right answer. This helps us show relevant learning topics, not investment recommendations.</p>
+<button class="choice" onclick="pick(this,'confident')">🙂 I feel fairly confident<span>I understand the basics, but want to learn more.</span></button>
+<button class="choice" onclick="pick(this,'confused')">🤔 I feel confused<span>There is a lot of information and I don't know where to start.</span></button>
+<button class="choice" onclick="pick(this,'worried')">😟 I am worried about losses<span>Market changes make me uncertain.</span></button>
+<button class="choice" onclick="pick(this,'unsure')">🧭 I am not sure what to do next<span>I need a simple explanation of the options and concepts.</span></button>
+<button class="btn" onclick="go(2)">Continue</button>
+</section>
+<section id="s2" class="hidden">
+<button class="back" onclick="go(1)">← Back</button><div class="eyebrow">Your guided journey · 2 of 4</div><h1>First, understand the experience</h1><p>A first investment is a learning moment. Its value can move up or down, and short-term movement alone does not explain whether an investment fits someone's goals.</p>
+<div class="card"><div class="row"><b>Illustrative investment value</b><span class="pill">DEMO</span></div><h2>₹4,850</h2><div class="small">Example only · starting amount ₹5,000</div><div style="margin:13px 0" class="meter"><i></i></div><p style="margin-bottom:0">A change in displayed value is not a complete measure of an investment's suitability or long-term outcome.</p></div>
+<div class="card"><div class="tile"><div class="ico">💡</div><div><b style="font-size:13px">What matters?</b><div class="small">Your time horizon, ability to take risk, liquidity needs and understanding of the product.</div></div></div></div>
+<div class="notice">This is general education, not personal financial advice. Consider your own circumstances and consult a qualified professional if you need advice.</div>
+<button class="btn" onclick="go(3)">Explore learning topics</button>
+</section>
+<section id="s3" class="hidden">
+<button class="back" onclick="go(2)">← Back</button><div class="eyebrow">Your guided journey · 3 of 4</div><h1>Choose what you'd like to understand</h1><p>Pick a topic. You can explore more than one.</p>
+<button class="choice" onclick="topic(this,'risk')"><div class="tile"><div class="ico">🌊</div><div>Risk & market movements<span>Why values change and what risk means.</span></div></div></button>
+<button class="choice" onclick="topic(this,'basics')"><div class="tile"><div class="ico">📚</div><div>Investment basics<span>Common investment terms explained simply.</span></div></div></button>
+<button class="choice" onclick="topic(this,'liquidity')"><div class="tile"><div class="ico">🛟</div><div>Liquidity & emergency funds<span>Understanding access to money and financial buffers.</span></div></div></button>
+<button class="btn" onclick="openLesson()">Start learning</button>
+</section>
+<section id="s4" class="hidden">
+<button class="back" onclick="go(3)">← Topics</button><div class="eyebrow">Investor Confidence Centre</div><h1 id="lessonTitle">A quick learning card</h1><p id="lessonIntro"></p>
+<div class="card"><div class="eyebrow">Key idea</div><h2 id="lessonHead"></h2><p id="lessonBody"></p></div>
+<div class="notice">Learning content is general and educational. It does not tell you what to buy, sell or hold.</div>
+<button class="btn" onclick="go(5)">Check what I learned</button>
+</section>
+<section id="s5" class="hidden">
+<button class="back" onclick="go(4)">← Back</button><div class="eyebrow">Your guided journey · 4 of 4</div><h1>Quick knowledge check</h1><p id="quizQuestion">Which statement is most accurate?</p>
+<button class="choice" onclick="answer(this,false)">A short-term fall always means an investment is unsuitable.</button>
+<button class="choice" onclick="answer(this,true)">Risk, time horizon and liquidity needs are important to understand.</button>
+<button class="choice" onclick="answer(this,false)">Past returns guarantee future performance.</button>
+<div id="feedback" class="small" style="margin:10px 0"></div>
+<button class="btn" onclick="finish()">Finish learning</button>
+</section>
+<section id="s6" class="hidden">
+<div style="font-size:35px;margin:18px 0">🌱</div><div class="eyebrow">Journey complete</div><h1>One step closer to understanding.</h1><p>You explored a topic and completed a short knowledge check. Keep learning at your own pace — there is no pressure to make an investment decision now.</p>
+<div class="card"><b>Your learning summary</b><div class="row" style="margin-top:12px"><span class="small">Topic explored</span><b id="summaryTopic" style="font-size:12px">Risk & market movements</b></div><div class="row" style="margin-top:10px"><span class="small">Knowledge check</span><span class="pill" id="summaryQuiz">Completed</span></div></div>
+<button class="btn" onclick="go(0)">Return to home</button><button class="btn secondary" onclick="go(3)">Explore another topic</button>
+</section>
+</main></div>
+<aside class="side">
+<h2>A calmer second step starts with understanding.</h2>
+<p>This prototype explores how a guided learning experience could support first-job earners after their first investment.</p>
+<div class="sidebox"><b>What this concept combines</b><ul><li><b>Guided journey:</b> a clear, optional sequence from first investment to learning.</li><li><b>Confidence centre:</b> bite-sized education linked to the user's stated concern.</li><li><b>Choice and control:</b> users can go back, stop at any point or return later; no pressure to transact.</li></ul></div>
+<div class="sidebox"><b>Research tasks for 3 target users</b><ol><li>Find the journey entry point without help.</li><li>Complete one learning path and explain the key idea.</li><li>Tell us what felt useful, confusing or pressuring.</li></ol></div>
+<div class="notice"><b>Prototype boundaries:</b> fictional data only. No login, account access, live market data, financial transactions, product recommendations or personal investment advice. Independent academic concept; not an official Groww product.</div>
+</aside></div></div>
+<script>
+let current=0, feeling='', selectedTopic='risk', quizOK=false;
+const names={risk:'Risk & market movements',basics:'Investment basics',liquidity:'Liquidity & emergency funds'};
+const lessons={
+risk:['Risk & market movements','Why can an investment value change?','Values can move for many reasons.','Market prices can rise or fall. Risk describes uncertainty around outcomes; it is not removed by checking an app frequently. A person’s time horizon, goals and ability to absorb losses all matter.'],
+basics:['Investment basics','Understand before you decide','Know the product, not just the label.','Different investment products have different risks, costs, liquidity and time horizons. Learn what an asset invests in, how its value can change, and what fees or restrictions may apply.'],
+liquidity:['Liquidity & emergency funds','Access to money matters','Plan for needs before taking risk.','Liquidity is how easily an asset can be converted to cash. Emergency savings can help cover unexpected expenses. Money needed soon may need a different approach from money set aside for longer-term goals.']
+};
+function go(n){document.querySelectorAll('main section').forEach(x=>x.classList.add('hidden'));document.getElementById('s'+n).classList.remove('hidden');current=n;document.getElementById('prog').style.width=({0:0,1:20,2:40,3:60,4:78,5:92,6:100}[n])+'%';}
+function pick(el,v){document.querySelectorAll('#s1 .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');feeling=v;const t={confident:'risk',confused:'basics',worried:'risk',unsure:'basics'}[v];const i=['risk','basics','liquidity'].indexOf(t);topic(document.querySelectorAll('#s3 .choice')[i],t);}
+function topic(el,v){document.querySelectorAll('#s3 .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');selectedTopic=v;}
+function openLesson(){quizOK=false;document.querySelectorAll('#s5 .choice').forEach(x=>x.classList.remove('selected'));document.getElementById('feedback').textContent='';let l=lessons[selectedTopic];document.getElementById('lessonTitle').textContent=l[0];document.getElementById('lessonIntro').textContent='A short, neutral explainer selected from your learning interests.';document.getElementById('lessonHead').textContent=l[2];document.getElementById('lessonBody').textContent=l[3];go(4);}
+function answer(el,ok){document.querySelectorAll('#s5 .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');quizOK=ok;document.getElementById('feedback').textContent=ok?'Correct — understanding risk, time horizon and liquidity is important.':'Not quite. Review the learning card and try to identify the balanced statement.';document.getElementById('feedback').style.color=ok?'#08784f':'#9a5b13';}
+function finish(){if(!quizOK){document.getElementById('feedback').textContent='Please select the correct educational statement to complete this demo check.';return;}document.getElementById('summaryTopic').textContent=names[selectedTopic];document.getElementById('summaryQuiz').textContent='Passed';go(6);}
+</script></body></html>
